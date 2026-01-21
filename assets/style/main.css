@@ -1,0 +1,104 @@
+.navbar{
+    background-color: pink;
+    padding: 15px 30px;
+    }
+    .nav-menu{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    }
+    .nav-link{
+    color: black;
+    text-decoration: none;
+    font-size: 25px;
+    font-family: Arial, black;
+    }
+    .nav-link:hover{
+    background-color: black;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+    }
+    button{
+    color: black;
+    background-color: white;
+    font-size: 20px;
+    font-family: Arial, black;
+    cursor: pointer;
+    border: none;
+    text-decoration: none;
+    }
+    button:hover{
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+    }
+    a{
+    display: inline-block;
+    background-color: white;
+    text-decoration: none;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 15px;
+    }
+    a:hover{
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+    }
+    .hero-image{
+    background-image: url("school-bus-4406479.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 440px;
+    border-radius: 10px;
+    }
+    .hero-text{
+    color: white;
+    text-align: center;
+    font-size: 42px;
+    font-family: Arial, black;
+    position: relative;
+    top: 50%;
+    }
+    iframe{
+    width: 100%;
+    }
+    footer{
+    text-align: center;
+    }
+    .youtube{
+    display: flex;
+    margin-right: 10px;
+    }
+    h2{
+    text-align: centre;
+    font-size: 42px;
+    font-family: Arial, black;
+    }
+    h1{
+    font-size: 50px;
+    font-family: Calibri;
+    }
+    ul{
+    background-color: black;
+    color: white;
+    padding: 30px 30px;
+    }
+    .hero-text{
+    color: white;
+    text-align: center;
+    font-size: 42px;
+    font-family: Arial, black;
+    position: relative;
+    top: 50%;
+    }
+    .hero-image{
+    background-image: url("school-bus-4406479.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 440px;
+    border-radius: 10px;
+    }
